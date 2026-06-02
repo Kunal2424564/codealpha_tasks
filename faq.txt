@@ -1,0 +1,5 @@
+java=Java is an object oriented programming language.
+oop=OOP stands for Object Oriented Programming.
+inheritance=Inheritance allows one class to acquire properties of another class.
+polymorphism=Polymorphism means many forms.
+constructor=A constructor initializes an object.
